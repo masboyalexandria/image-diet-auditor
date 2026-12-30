@@ -74,9 +74,22 @@ Deductions applied: oversized images (1) −9; legacy format ≥10 KB (3) −12;
 Estimates: oversized savings assume bytes scale with pixel area at the same format/quality (resize to 2× display width for retina). Legacy-format savings use a 30% factor (typical WebP/AVIF saving vs PNG/JPEG is ~25–35%). Both are estimates, not measurements. Candidate selection: srcset+sizes → smallest candidate ≥2× display width; srcset without sizes → largest (browser assumes 100vw); otherwise src.
 ```
 
+## Proof (real subjects, 2 Dec 2026)
+
+| Subject | Images | Image bytes | Est. savings | Score |
+|---|---|---|---|---|
+| Agensi creator page (live) | 19 | 135,173 | 12,607 | 73/100 (C) |
+| Hashnode blog homepage (live) | 0 | 0 | 0 | 100/100 (A) |
+| Forge-built landing page | 0 | 0 | 0 | 100/100 (A) |
+| Planted fixture (labeled defects) | 4 | 1,937,028 | 1,289,953 | 64/100 (C) |
+
+Sample reports: [live creator-page audit](sample-output/agensi-creator-report.md) · [planted-fixture audit](sample-output/fixture-report.md). Honest limits: audits served HTML only (JS-injected images, CSS backgrounds and video posters are out of scope); savings are estimates with stated factors, not measurements.
+
 ## Get the full skill
 
-**→ [Mas Boy's creator profile on Agensi](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria)** — $9.99; the direct listing link replaces this line the moment it goes live.
+**→ [Mas Boy's creator profile on Agensi](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria)** — $9.99, listing in review; the direct listing link replaces this line the moment it goes live.
+
+Disclosure: the Agensi link above is an affiliate link — joining through it may earn the creator a commission on purchases for 6 months at no extra cost to you.
 
 ## Pair it with
 
